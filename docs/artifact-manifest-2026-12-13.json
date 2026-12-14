@@ -1,0 +1,66 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Accelerating-Resource-Adequacy",
+  "default_branch_commit_before_reconciliation": "7fdfed73c91b0f54f2173c09aae5152743cf0be9",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "(Draft)Bridging UEVF with ARQ.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b27e49ddf49ea644fb435ab82bf96378887bccaa",
+      "size": 6275,
+      "url": "https://api.github.com/repos/nousentllc/Accelerating-Resource-Adequacy/git/blobs/b27e49ddf49ea644fb435ab82bf96378887bccaa",
+      "ref": "7fdfed73c91b0f54f2173c09aae5152743cf0be9",
+      "branch": "main"
+    },
+    {
+      "path": "Fast-Track Interconnection Queues in U.S. Power Markets.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb69e514c8e8d027b9e1590fef6fe739c1f51e7f",
+      "size": 280161,
+      "url": "https://api.github.com/repos/nousentllc/Accelerating-Resource-Adequacy/git/blobs/fb69e514c8e8d027b9e1590fef6fe739c1f51e7f",
+      "ref": "7fdfed73c91b0f54f2173c09aae5152743cf0be9",
+      "branch": "main"
+    },
+    {
+      "path": "Queued Up 2024 Edition_1.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31769041a085aa884c227f6ecc602a893c22cf9a",
+      "size": 9073347,
+      "url": "https://api.github.com/repos/nousentllc/Accelerating-Resource-Adequacy/git/blobs/31769041a085aa884c227f6ecc602a893c22cf9a",
+      "ref": "7fdfed73c91b0f54f2173c09aae5152743cf0be9",
+      "branch": "main"
+    },
+    {
+      "path": "references.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d0d28b420ba8eb4f128091e4bb8a436a23e332a",
+      "size": 15783,
+      "url": "https://api.github.com/repos/nousentllc/Accelerating-Resource-Adequacy/git/blobs/5d0d28b420ba8eb4f128091e4bb8a436a23e332a",
+      "ref": "7fdfed73c91b0f54f2173c09aae5152743cf0be9",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Fast-Track Interconnection Queues in U.S. Power Markets.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `siunitx.sty' not found.",
+      "exit_code": 12
+    },
+    {
+      "source_path": "(Draft)Bridging UEVF with ARQ.tex",
+      "status": "not_rebuilt",
+      "reason": "!pdfTeX error: pdflatex (file tcrm1095): Font tcrm1095 at 600 not found",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
